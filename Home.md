@@ -1,1 +1,28 @@
- 1
+Este trabalho foi feito por Simão Zhu e Pedro Xu, o trabalho demorou 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+As ideias sobre jogo 2048
+
+A operação principal é deslizar para cima, para baixo, para a esquerda e para a direita, e os números são armazenados apenas em um vetor bidimensional 4 x 4.  A parte pública da categoria de jogo inclui principalmente deslizar, imprimir, julgar se o jogo acabou e obter a função do operador, enquanto a parte privada é principalmente a função de deslizamento para cima, para baixo, esquerda e direita e a função de julgamento. Além disso, um vetor 4x 4 padrão é declarado (podemos passar A função resize é modificada).
+
+Na verdade, é uma travessia de um bivetor (dois for ciclo). A parte um pouco mais complicada é a saída de “|” “_”.
+
+Implementação de função slide na parte pública.
+
+Na verdade, é uma estrutura de switch simples, a partida de entrada do usuário digitar, transferir diferentes funções, deslizar a case e tem uma estrutura do while, a razão é que as quatro funções deslizantes da parte privada podem deslizar apenas uma vez no quadro, por exemplo, 4-0-0-0, deslizar para a direita só aparece 0-4-0-0, então usar do-while para transferir a função de deslizar para a direita várias vezes.
+
+A realização de função judgeOver
+
+A ideia é simplesmente atravessar, aparece 2048, o jogo acabou, e aí está 0, o jogo não acabou.  Mas há outra situação em que o tabuleiro está cheio, mas ainda pode deslizar. Nesse caso, crie um tabuleiro de cópia e deslize-o para cima e para baixo. Se houver um espaço vazio, o jogo não acaba.
