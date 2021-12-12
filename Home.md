@@ -1,19 +1,13 @@
-Este trabalho foi feito por Simão Zhu e Pedro Xu, o trabalho demorou 
+Este trabalho foi feito por Simão Zhu e Pedro Xu, o trabalho demorou ![](https://imgur.com/a/3U0hsIu)
 
 
-
-
-
-
-
-
-
-
-
-
+https://i.imgur.com/KTN8JGW.jpeg
 
 
 As ideias sobre jogo 2048
+
+
+
 
 A operação principal é deslizar para cima, para baixo, para a esquerda e para a direita, e os números são armazenados apenas em um vetor bidimensional 4 x 4.  A parte pública da categoria de jogo inclui principalmente deslizar, imprimir, julgar se o jogo acabou e obter a função do operador, enquanto a parte privada é principalmente a função de deslizamento para cima, para baixo, esquerda e direita e a função de julgamento. Além disso, um vetor 4x 4 padrão é declarado (podemos passar A função resize é modificada).
 
