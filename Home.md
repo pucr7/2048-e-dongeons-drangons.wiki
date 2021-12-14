@@ -14,7 +14,7 @@ Segundo passo
 
 **As ideias sobre jogo 2048**
 
-  A operação principal é deslizar para cima, para baixo, para a esquerda e para a direita, e os números são armazenados apenas em um vetor bidimensional 4 x 4.  A parte pública da categoria de jogo inclui principalmente deslizar, imprimir, julgar se o jogo acabou e obter a função do operador, enquanto a parte privada é principalmente a função de deslizamento para cima, para baixo, esquerda e direita e a função de julgamento. Além disso, um vetor 4x 4 padrão é declarado (podemos passar a função resize é modificada).
+  A operação principal é deslizar para cima, para baixo, para a esquerda e para a direita, e os números são armazenados apenas em um vetor bidimensional 2 x 2.  A parte pública da categoria de jogo inclui principalmente deslizar, imprimir, julgar se o jogo acabou e obter a função do operador, enquanto a parte privada é principalmente a função de deslizamento para cima, para baixo, esquerda e direita e a função de julgamento. Além disso, um vetor 2 x 2 padrão é declarado (podemos passar a função resize é modificada).
 ![](https://i.imgur.com/xtc1Nd0.png)
 
   Na verdade, é uma travessia de um bivetor (dois for ciclo). A parte um pouco mais complicada é a saída de “|” “_”.
