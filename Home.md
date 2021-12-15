@@ -1,6 +1,6 @@
 **As ideias sobre jogo Dungeons and Dragons**
 
-Primeiro passo definir informação básica do protagonista.
+Definir informação básica do protagonista.
 
 ![](https://i.imgur.com/31w64er.png)
 
@@ -8,10 +8,52 @@ Definir se deve ser aprovado na alfândega, definir função weapon shop, defini
 
 ![](https://i.imgur.com/HpsEtYX.png)
 
-Segundo passo 
+Usa int main(), dentro do int main() usa símbolo de saída cout para mostrar o texto.
 
+![](https://i.imgur.com/4WswyiU.png\)
 
+Aqui cria int VILLAGE para definir itens de seleção.
 
+![](https://i.imgur.com/N7H9SHC.png)
+
+Neste imagem representa código dos itens de seleção, que aqui usa while e dentro do while usa if para julgar as ações.
+
+![](https://i.imgur.com/vFSM3n4.png)
+
+Neste caso usa switch que uma instrução switch permite testar quando uma variável é igual a vários valores. Cada valor é chamado de caso, e a variável sendo testada será verificada para cada caso de switch.
+
+![](https://i.imgur.com/AuTb9Cg.png)
+
+Aqui usa outra vez switch, dentro disto esta calcular se tem dinheiro suficiente comprar coisas.
+
+![](https://i.imgur.com/X8DMVTX.png)
+
+Depois de entrar no weaponshop, quando introduzir número 7 vai voltar main()função principal.
+
+![](https://i.imgur.com/jKJoK6x.png)
+
+As Configurações do void store() e do weaponshop() são igual, pode se referir a leitura.
+
+void store:
+
+![](https://i.imgur.com/H27go3F.png)
+
+void weaponshop:
+
+![](https://i.imgur.com/AKCIzxT.png)
+
+Aqui esta primeiro funções de batalha, usar ponteiros para tratar, para evitar corrupção de memória.
+
+![](https://i.imgur.com/Aaqrs7f.png)
+
+Neta imagem mostra fórmula de cálculo de ataque, matar = poder de ataque * 2 poder de defesa, os jogadores podem escolher atacar e escapar de cada rodada.
+
+![](https://i.imgur.com/WSEmznW.png)
+
+Aqui a imagem mostra segunda funções de batalha que configurações é igual do primeiro batalha.
+
+![](https://i.imgur.com/BTRxkO8.png)
+ 
 **As ideias sobre jogo 2048**
 
   A operação principal é deslizar para cima, para baixo, para a esquerda e para a direita, e os números são armazenados apenas em um vetor bidimensional 2 x 2.  A parte pública da categoria de jogo inclui principalmente deslizar, imprimir, julgar se o jogo acabou e obter a função do operador, enquanto a parte privada é principalmente a função de deslizamento para cima, para baixo, esquerda e direita e a função de julgamento. Além disso, um vetor 2 x 2 padrão é declarado (podemos passar a função resize é modificada).
