@@ -10,7 +10,7 @@ Definir se deve ser aprovado na alfândega, definir função weapon shop, defini
 
 Usa int main(), dentro do int main() usa símbolo de saída cout para mostrar o texto.
 
-![](https://i.imgur.com/4WswyiU.png\)
+![](https://i.imgur.com/qWFoIwV.png)
 
 Aqui cria int VILLAGE para definir itens de seleção.
 
@@ -54,6 +54,7 @@ Aqui a imagem mostra segunda funções de batalha que configurações é igual d
 
 ![](https://i.imgur.com/BTRxkO8.png)
  
+
 **As ideias sobre jogo 2048**
 
   A operação principal é deslizar para cima, para baixo, para a esquerda e para a direita, e os números são armazenados apenas em um vetor bidimensional 2 x 2.  A parte pública da categoria de jogo inclui principalmente deslizar, imprimir, julgar se o jogo acabou e obter a função do operador, enquanto a parte privada é principalmente a função de deslizamento para cima, para baixo, esquerda e direita e a função de julgamento. Além disso, um vetor 2 x 2 padrão é declarado (podemos passar a função resize é modificada).
