@@ -1,3 +1,8 @@
+Aqui mostra o início do jogo
+
+![](https://i.imgur.com/XQbWqY8.png)
+
+
 **As ideias sobre jogo Dungeons and Dragons**
 
 Definir informação básica do protagonista.
@@ -76,7 +81,7 @@ A realização de função judgeOver
 
 **Implementação de função deslizante privada**
 
-![](https://i.imgur.com/Z5ecM1w.png)
+![](https://i.imgur.com/gsGNENh.png)
 
   Aqui é muito simples, são duas travessias, um movimento e uma fusão.
 
